@@ -40,17 +40,12 @@ main {
 }
 
 .tarjeta {
-    display: inline-block;
     width: 30%;
-    padding: 20px;
-    border: 1px solid #ccc;
-    margin: 10px;
-    vertical-align: top;
+    margin: 1%;
+    box-sizing: border-box;
 }
 
-.tarjeta {
-    box-sizing: content-box;
-}
+
 
 .precio {
     display: block;
