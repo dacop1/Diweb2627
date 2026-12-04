@@ -16,13 +16,16 @@ body {
 header {
     background-color: var(--color-principal);
     color: white;
-    padding: var(espaciado);
+    /* Añadido tarea 2 */
+    padding: var(--espaciado);
     text-align: center;
 }
 
 header h1 {
     font-size: 32px;
     margin-bottom: 5px;
+    /* Añadido tarea 2 */
+    background-color: var(--color-principal);
 }
 
 main {
@@ -75,6 +78,8 @@ button {
     padding: 12px 20px;
     border: none;
     cursor: pointer;
+    /* Añadido tarea 2 */
+    background-color: var(--color-principal); 
 }
 
 button:hover {
