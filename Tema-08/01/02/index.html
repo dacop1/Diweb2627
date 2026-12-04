@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorio Modelo de Cajas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Contenedor principal centrado */
+        .contenedor {
+            width: 900px;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        /* Tarjetas */
+        .tarjeta {
+            width: 250px;
+            height: 180px;
+            padding: 20px;
+            margin: 15px;
+            border: 3px solid #333;
+            border-radius: 15px;
+            display: inline-block;
+            vertical-align: top;
+            background-color: white;
+        }
+
+        .tarjeta1 {
+            background-color: #ffd6d6;
+            box-sizing: content-box;
+        }
+
+        .tarjeta2 {
+            background-color: #d6ffd6;
+            box-sizing: border-box;
+        }
+
+        .tarjeta3 {
+            background-color: #d6e4ff;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+
+    <div class="tarjeta tarjeta1">
+        <h3>Tarjeta 1</h3>
+        <p>Usa content-box.</p>
+    </div>
+
+    <div class="tarjeta tarjeta2">
+        <h3>Tarjeta 2</h3>
+        <p>Usa border-box.</p>
+    </div>
+
+    <div class="tarjeta tarjeta3">
+        <h3>Tarjeta 3</h3>
+        <p>Contenido diferente.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
